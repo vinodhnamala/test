@@ -1,0 +1,16 @@
+Read the complete `docs/dynamic-forms-complete-handoff.md` file and treat it as the technical specification and implementation reference for our dynamic forms framework.
+
+Inspect my existing solution before making any changes.
+
+1. Compare the existing implementation against the specification.
+2. Reuse existing classes, interfaces, namespaces and project structure.
+3. Implement any missing components.
+4. Preserve the agreed architecture and JSON contracts.
+5. Do not introduce hardcoded validator-specific switch statements.
+6. Build the solution and resolve compilation errors.
+7. Create unit tests for each validation component.
+8. Continue pending implementations in dependency order.
+9. Do not implement approval workflows or business data storage yet.
+10. Ask for confirmation before making architectural changes.
+
+Work on one component at a time and report implementation progress, compilation results and test results.
